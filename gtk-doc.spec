@@ -8,12 +8,12 @@ Summary(es.UTF-8):	El generador de documentación del GTK
 Summary(pl.UTF-8):	Narzędzie do generowania dokumentacji API do GTK+ i GNOME
 Summary(pt_BR.UTF-8):	O gerador de documentação do GTK
 Name:		gtk-doc
-Version:	1.37.0
+Version:	1.37.1
 Release:	1
 License:	GPL v2+
 Group:		Development/Tools
 Source0:	https://download.gnome.org/sources/gtk-doc/1.37/%{name}-%{version}.tar.xz
-# Source0-md5:	21bcabdf2aff8d7738359a4e88b52d5d
+# Source0-md5:	7877a64099a6aec371365ddaf371f054
 Patch0:		%{name}-noarch.patch
 Patch2:		%{name}-struct-end.patch
 URL:		https://wiki.gnome.org/DocumentationProject/GtkDoc
